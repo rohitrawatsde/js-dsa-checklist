@@ -1,0 +1,78 @@
+var str= "Hello world"
+// var result={}
+var newStr=str.toLowerCase().split("")
+for(i=0;i<newStr.length;i++){
+ if(str[i]==" ") continue;
+    
+    // Skip duplicate occurrences
+    
+    if (newStr.indexOf(newStr[i]) !== i) continue;
+  
+  var count=0;
+  for (j=0;j<newStr.length;j++){
+   if(newStr[i]==newStr[j]){
+     count++
+   }
+ 
+ }
+ 
+// result[newStr[i]]=count;
+
+   if(count > 1){
+      console.log(`${newStr[i]} : ${count}`)
+   }
+
+}
+
+// console.log(result)
+
+// function characterFrequency(str) {
+//     let result = {};
+//     let repeated = {};
+//     for (let char of str.toLowerCase()) {
+//         if (char === " ") continue;
+//         result[char] = (result[char] || 0) + 1;
+//     }
+
+//     for(let char in result){
+//         if(result[char] > 1){
+//            repeated[char] = result[char];
+//         }
+//     }
+
+//     return repeated;
+// }
+
+
+// function characterFrequency(str) {
+//     str = str.toLowerCase().split("");
+//     let result = {};
+
+//     for(let i = 0; i<str.length;i++){  
+        
+//     if(str[i] == " ") continue;
+
+//     let count = 0;
+        
+//     for(let j = 0; j<str.length;j++){
+//         if(str[i] == str[j]){
+//             count++
+//         }
+//     }
+
+//         result[str[i]] = count;
+//     }
+
+//     return result;
+// }
+
+// function characterFrequency(str) {
+//     return str.toLowerCase().split("")
+//     .filter(char=> char !== " ")
+//     .reduce((acc,char)=>{
+//        acc[char] = ( acc[char] || 0 ) + 1;
+//        return acc;
+//     },{});
+// }
+
+// console.log(characterFrequency("Hello World"));
